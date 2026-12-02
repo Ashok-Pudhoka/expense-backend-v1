@@ -1,4 +1,4 @@
-# expense-backend-v1
+## expense-backend-v1
 
 Expense app API: Node.js 24, Express 5, CommonJS, `mysql2` pool.
 The `session-01` baseline is **Prometheus-instrumented** (`prom-client`, served
